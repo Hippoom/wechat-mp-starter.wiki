@@ -16,6 +16,8 @@ wechat:
 By default, a `WeChatMpOAuth2AccessTokenAuthentication` is stored in the session once the OAuth2 protocol succeeds, in the meantime, a server side cookie (JSESSIONID) and a client side cookie (XSRF-TOKEN) is sent to the user agent. The user agent can user the XSRF-TOKEN to pass the CSRF protection later on:
 
 ```javascript
+import Cookies from 'universal-cookie';
+
 let cookies = new Cookies();
 let headers = new Headers();
 headers.set("X-XSRF-TOKEN", cookies.get("XSRF-TOKEN"));
