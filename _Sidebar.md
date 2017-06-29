@@ -2,7 +2,7 @@
 + weixin-java-mp support  
   + [Autowiring WxMpConfigStorage](https://github.com/Hippoom/wechat-mp-starter/wiki/Autowiring-WxMpConfigStorage)  
   + [Autowiring WxMpService](https://github.com/Hippoom/wechat-mp-starter/wiki/Autowiring-WxMpService)  
-  + Autowiring other services
+  + [Autowiring other services](https://github.com/Hippoom/wechat-mp-starter/wiki/Autowiring-OtherService)  
   + Customizing WxMpMessageRouter
   + Identity & Access
     + OAuth2 support
