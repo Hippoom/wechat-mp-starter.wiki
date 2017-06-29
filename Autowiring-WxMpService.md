@@ -1,4 +1,4 @@
-The starter will provide a `WxMpService` instance by default. You can provide a `WxMpService` instance instead:
+The starter provides a `WxMpService` instance by default. You can provide a `WxMpService` instance instead:
 
 ```java
     @Configuration
