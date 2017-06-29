@@ -1,0 +1,10 @@
++ [Quick start](https://github.com/Hippoom/wechat-mp-starter/wiki/Quick-Start)  
++ weixin-java-mp support  
+  + [Autowiring WxMpConfigStorage](https://github.com/Hippoom/wechat-mp-starter/wiki/Autowiring-WxMpConfigStorage)  
+  + Autowiring WxMpService
+  + Autowiring other services
+  + Customizing WxMpMessageRouter
+  + Identity & Access
+    + OAuth2 support
+    + Authentication with spring-security
+    + Getting @CurrentWeChatMpUser
