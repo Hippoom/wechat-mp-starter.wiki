@@ -3,7 +3,7 @@
   + [Autowiring WxMpConfigStorage](https://github.com/Hippoom/wechat-mp-starter/wiki/Autowiring-WxMpConfigStorage)  
   + [Autowiring WxMpService](https://github.com/Hippoom/wechat-mp-starter/wiki/Autowiring-WxMpService)  
   + [Autowiring other services](https://github.com/Hippoom/wechat-mp-starter/wiki/Autowiring-OtherService)  
-  + Customizing WxMpMessageRouter
+  + [Customizing WxMpMessageRouter](https://github.com/Hippoom/wechat-mp-starter/wiki/Customizing-WxMpMessageRouter)
   + Identity & Access
     + OAuth2 support
     + Authentication with spring-security
