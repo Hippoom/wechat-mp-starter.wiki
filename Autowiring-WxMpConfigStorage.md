@@ -1,4 +1,4 @@
-The starter will provide a `WxMpInMemoryConfigStorage` instance by default. You can setup your WeChat MP appId and secret in the application{-profile}.properties or application{-profile}.yaml
+The starter provides a `WxMpInMemoryConfigStorage` instance by default. You can setup your WeChat MP appId and secret in the application{-profile}.properties or application{-profile}.yaml
 ```yaml
     wechat:
       mp:
