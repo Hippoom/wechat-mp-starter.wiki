@@ -5,7 +5,7 @@
     + [Autowiring WxMpService](https://github.com/Hippoom/wechat-mp-starter/wiki/Autowiring-WxMpService)  
     + [Autowiring other services](https://github.com/Hippoom/wechat-mp-starter/wiki/Autowiring-OtherService)  
   + Inbound messaging
-    + [Built-in inbound message endpoint](https://github.com/Hippoom/wechat-mp-starter/wiki/Built-in-inbound-message-endpoint
+    + [Built-in inbound message endpoint](https://github.com/Hippoom/wechat-mp-starter/wiki/Built-in-inbound-message-endpoint)
     + [Customizing WxMpMessageRouter](https://github.com/Hippoom/wechat-mp-starter/wiki/Customizing-WxMpMessageRouter)
   + Identity & Access
     + OAuth2 support
