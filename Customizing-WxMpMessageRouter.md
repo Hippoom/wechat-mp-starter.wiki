@@ -9,7 +9,8 @@ import org.springframework.context.annotation.Configuration;
 
 @Configuration
 @RequiredArgsConstructor
-public class WeChatMpInboundMessageConfiguration extends WeChatMpInboundMessagingConfigurerAdapter {
+public class WeChatMpInboundMessageConfiguration 
+    extends WeChatMpInboundMessagingConfigurerAdapter {
 
     private final QrCodeScannedEventHandler qrCodeScannedEventHandler;
 
