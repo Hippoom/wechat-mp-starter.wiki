@@ -9,5 +9,5 @@
     + [Customizing WxMpMessageRouter](https://github.com/Hippoom/wechat-mp-starter/wiki/Customizing-WxMpMessageRouter)
   + Identity & Access
     + [OAuth2 support](https://github.com/Hippoom/wechat-mp-starter/wiki/OAuth2)
-    + Authentication with spring-security
-    + Getting @CurrentWeChatMpUser
+    + [Authentication with spring-security](https://github.com/Hippoom/wechat-mp-starter/wiki/Authentication)
+    + [Getting @CurrentWeChatMpUser](https://github.com/Hippoom/wechat-mp-starter/wiki/CurrentWeChatMpUser)
