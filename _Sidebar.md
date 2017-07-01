@@ -11,4 +11,6 @@
     + [OAuth2 support](https://github.com/Hippoom/wechat-mp-starter/wiki/OAuth2)
     + [Authentication with spring-security](https://github.com/Hippoom/wechat-mp-starter/wiki/Authentication)
     + [Identifying @CurrentWeChatMpUser](https://github.com/Hippoom/wechat-mp-starter/wiki/CurrentWeChatMpUser)
+  + JS SDK support
+    + [JS config HTTP endpoint](https://github.com/Hippoom/wechat-mp-starter/wiki/js-config-http-endpoint)
 + [Release notes](https://github.com/Hippoom/wechat-mp-starter/wiki/release-notes)
