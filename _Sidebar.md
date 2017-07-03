@@ -13,4 +13,7 @@
     + [Identifying @CurrentWeChatMpUser](https://github.com/Hippoom/wechat-mp-starter/wiki/CurrentWeChatMpUser)
   + JS SDK support
     + [JS config HTTP endpoint](https://github.com/Hippoom/wechat-mp-starter/wiki/js-config-http-endpoint)
+  + Testing
+    + [Fixtures](https://github.com/Hippoom/wechat-mp-starter/wiki/test-fixtures)
+    + [Authentication](https://github.com/Hippoom/wechat-mp-starter/wiki/test-authentication)
 + [Release notes](https://github.com/Hippoom/wechat-mp-starter/wiki/release-notes)
