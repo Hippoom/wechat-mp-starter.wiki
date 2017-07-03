@@ -1,7 +1,7 @@
 
 ### API Enhancements
 
-1. Introduced [wechat-mp-starter-test]()
+1. Introduced `wechat-mp-starter-test`, see [fixtures](https://github.com/Hippoom/wechat-mp-starter/wiki/test-fixtures) and [authentication](https://github.com/Hippoom/wechat-mp-starter/wiki/test-authentication)
 
 ### Bug fixes
 
